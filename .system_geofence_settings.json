@@ -1,0 +1,62 @@
+{
+  "TEST_GEOFENCE_BIZ_ALPHA": {
+    "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+    "enabled": true,
+    "outsideGeofenceAction": "BLOCK",
+    "clockOutPolicy": "OPTIONAL",
+    "gpsUnavailableAction": "REQUIRE_APPROVAL",
+    "gpsAccuracyThreshold": 50,
+    "fieldEmployeesExempt": true,
+    "allowClientVisits": true,
+    "updatedAt": "2026-12-09T15:11:52.477Z",
+    "updatedBy": "SYSTEM"
+  },
+  "TEST_GEOFENCE_BIZ_BETA": {
+    "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+    "enabled": false,
+    "outsideGeofenceAction": "ALLOW_WITH_WARNING",
+    "clockOutPolicy": "OPTIONAL",
+    "gpsUnavailableAction": "REQUIRE_APPROVAL",
+    "gpsAccuracyThreshold": 50,
+    "fieldEmployeesExempt": true,
+    "allowClientVisits": true,
+    "updatedAt": "2026-12-09T15:11:52.477Z",
+    "updatedBy": "SYSTEM"
+  },
+  "ARC001": {
+    "businessCode": "ARC001",
+    "enabled": false,
+    "outsideGeofenceAction": "REQUIRE_APPROVAL",
+    "clockOutPolicy": "OPTIONAL",
+    "gpsUnavailableAction": "REQUIRE_APPROVAL",
+    "gpsAccuracyThreshold": 50,
+    "fieldEmployeesExempt": true,
+    "allowClientVisits": true,
+    "updatedAt": "2026-11-07T05:28:18.579Z",
+    "updatedBy": "SYSTEM_INIT"
+  },
+  "BIZ001": {
+    "businessCode": "BIZ001",
+    "enabled": false,
+    "outsideGeofenceAction": "REQUIRE_APPROVAL",
+    "clockOutPolicy": "OPTIONAL",
+    "gpsUnavailableAction": "REQUIRE_APPROVAL",
+    "gpsAccuracyThreshold": 50,
+    "fieldEmployeesExempt": true,
+    "allowClientVisits": true,
+    "updatedAt": "2026-11-29T07:19:00.408Z",
+    "updatedBy": "SYSTEM_INIT"
+  },
+  "BIZ000001": {
+    "businessCode": "BIZ000001",
+    "enabled": false,
+    "outsideGeofenceAction": "REQUIRE_APPROVAL",
+    "clockOutPolicy": "OPTIONAL",
+    "gpsUnavailableAction": "REQUIRE_APPROVAL",
+    "gpsAccuracyThreshold": 50,
+    "fieldEmployeesExempt": true,
+    "allowClientVisits": true,
+    "updatedAt": "2026-12-09T12:14:58.744Z",
+    "updatedBy": "SYSTEM_INIT"
+  }
+}

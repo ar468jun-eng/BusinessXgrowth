@@ -1,0 +1,38 @@
+{
+  "leads": [
+    {
+      "id": "e3b7ad45-2b80-4824-8f85-28a1212e5413",
+      "reference_number": "BWS-2026-9A316E",
+      "reference_code": "BWS-2026-9A316E",
+      "enquiry_type": "service",
+      "business_name": "Standalone Client",
+      "contact_person": "",
+      "email": "",
+      "business_email": "",
+      "phone": null,
+      "contact_phone": null,
+      "country": "International",
+      "website": null,
+      "requested_services": [
+        "other_business_support"
+      ],
+      "required_services": [
+        "other_business_support"
+      ],
+      "monthly_workload": "On-demand custom scope",
+      "preferred_contact_method": "email",
+      "consultation_preference": null,
+      "consultation_window": null,
+      "whatsapp_consent": false,
+      "message": "[On-Demand Service Request] \n\n",
+      "status": "new",
+      "next_followup_at": null,
+      "internal_notes": "",
+      "acknowledgement_sent": false,
+      "created_at": "2026-12-09T10:30:03.783Z",
+      "updated_at": "2026-12-09T10:30:03.783Z"
+    }
+  ],
+  "followups": [],
+  "notifications": []
+}

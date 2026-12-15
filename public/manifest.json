@@ -1,0 +1,86 @@
+{
+  "id": "/",
+  "name": "Business & Wages",
+  "short_name": "BizWages",
+  "description": "Employee attendance, working hours, shift wages, and automated payroll management platform.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "categories": [
+    "business",
+    "finance",
+    "productivity"
+  ],
+  "lang": "en",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Employee Attendance",
+      "short_name": "Attendance",
+      "url": "/#/worker/attendance",
+      "description": "Check in or view daily attendance records",
+      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Business Dashboard",
+      "short_name": "Dashboard",
+      "url": "/#/admin/dashboard",
+      "description": "View workforce dashboard and daily overview",
+      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Payroll & Wages",
+      "short_name": "Payroll",
+      "url": "/#/admin/payments",
+      "description": "Manage wage calculations and payout snapshots",
+      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Register Business",
+      "short_name": "Register",
+      "url": "/#/register-business",
+      "description": "Create a new business workspace",
+      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192" }]
+    }
+  ]
+}

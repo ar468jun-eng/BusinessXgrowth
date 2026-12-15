@@ -1,0 +1,1524 @@
+{
+  "TEST_GEOFENCE_BIZ_ALPHA": [
+    {
+      "id": "site_1792597656924_q6aqp",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-10-21T15:47:36.924Z",
+      "updatedAt": "2026-10-21T15:47:36.924Z"
+    },
+    {
+      "id": "site_1792597656927_2cw96",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-10-21T15:47:36.927Z",
+      "updatedAt": "2026-10-21T15:47:36.927Z"
+    },
+    {
+      "id": "site_1792597710905_7n846",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-10-21T15:48:30.905Z",
+      "updatedAt": "2026-10-21T15:48:30.905Z"
+    },
+    {
+      "id": "site_1792597710907_mxbtj",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-10-21T15:48:30.907Z",
+      "updatedAt": "2026-10-21T15:48:30.907Z"
+    },
+    {
+      "id": "site_1792597725862_tt4jx",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-10-21T15:48:45.862Z",
+      "updatedAt": "2026-10-21T15:48:45.862Z"
+    },
+    {
+      "id": "site_1792597725865_n38ts",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-10-21T15:48:45.865Z",
+      "updatedAt": "2026-10-21T15:48:45.865Z"
+    },
+    {
+      "id": "site_1792598008655_i6y0b",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-10-21T15:53:28.655Z",
+      "updatedAt": "2026-10-21T15:53:28.655Z"
+    },
+    {
+      "id": "site_1792598008657_7zxv2",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-10-21T15:53:28.657Z",
+      "updatedAt": "2026-10-21T15:53:28.657Z"
+    },
+    {
+      "id": "site_1792665352235_j5pcs",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-10-22T10:35:52.235Z",
+      "updatedAt": "2026-10-22T10:35:52.235Z"
+    },
+    {
+      "id": "site_1792665352237_jpq04",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-10-22T10:35:52.237Z",
+      "updatedAt": "2026-10-22T10:35:52.237Z"
+    },
+    {
+      "id": "site_1793776108453_tl3p6",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-04T07:08:28.453Z",
+      "updatedAt": "2026-11-04T07:08:28.453Z"
+    },
+    {
+      "id": "site_1793776108456_cy9ti",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-11-04T07:08:28.456Z",
+      "updatedAt": "2026-11-04T07:08:28.456Z"
+    },
+    {
+      "id": "site_1793953687381_q4tug",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-06T08:28:07.381Z",
+      "updatedAt": "2026-11-06T08:28:07.381Z"
+    },
+    {
+      "id": "site_1793953687383_omvi2",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-11-06T08:28:07.383Z",
+      "updatedAt": "2026-11-06T08:28:07.383Z"
+    },
+    {
+      "id": "site_1793954534929_jdyj3",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-06T08:42:14.929Z",
+      "updatedAt": "2026-11-06T08:42:14.929Z"
+    },
+    {
+      "id": "site_1793954534930_nyc2o",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-11-06T08:42:14.930Z",
+      "updatedAt": "2026-11-06T08:42:14.930Z"
+    },
+    {
+      "id": "site_1794029567050_45xev",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-07T05:32:47.050Z",
+      "updatedAt": "2026-11-07T05:32:47.050Z"
+    },
+    {
+      "id": "site_1794029567052_44e27",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-11-07T05:32:47.052Z",
+      "updatedAt": "2026-11-07T05:32:47.052Z"
+    },
+    {
+      "id": "site_1794029796533_wioem",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-07T05:36:36.533Z",
+      "updatedAt": "2026-11-07T05:36:36.533Z"
+    },
+    {
+      "id": "site_1794029796535_xbvc0",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-11-07T05:36:36.535Z",
+      "updatedAt": "2026-11-07T05:36:36.535Z"
+    },
+    {
+      "id": "site_1794030807662_v0och",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-07T05:53:27.662Z",
+      "updatedAt": "2026-11-07T05:53:27.662Z"
+    },
+    {
+      "id": "site_1794030807663_1vvw5",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-11-07T05:53:27.663Z",
+      "updatedAt": "2026-11-07T05:53:27.663Z"
+    },
+    {
+      "id": "site_1794293961475_hqou1",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-10T06:59:21.472Z",
+      "updatedAt": "2026-11-10T06:59:21.472Z"
+    },
+    {
+      "id": "site_1794293961479_mk433",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-11-10T06:59:21.479Z",
+      "updatedAt": "2026-11-10T06:59:21.479Z"
+    },
+    {
+      "id": "site_1794300140524_4xewt",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-10T08:42:20.524Z",
+      "updatedAt": "2026-11-10T08:42:20.524Z"
+    },
+    {
+      "id": "site_1794300140528_653g6",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-11-10T08:42:20.528Z",
+      "updatedAt": "2026-11-10T08:42:20.528Z"
+    },
+    {
+      "id": "site_1794301941543_k1v3q",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-10T09:12:21.543Z",
+      "updatedAt": "2026-11-10T09:12:21.543Z"
+    },
+    {
+      "id": "site_1794301941546_kvygd",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-11-10T09:12:21.546Z",
+      "updatedAt": "2026-11-10T09:12:21.546Z"
+    },
+    {
+      "id": "site_1794302058322_bkho6",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-10T09:14:18.322Z",
+      "updatedAt": "2026-11-10T09:14:18.322Z"
+    },
+    {
+      "id": "site_1794302058325_lc7st",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-11-10T09:14:18.325Z",
+      "updatedAt": "2026-11-10T09:14:18.325Z"
+    },
+    {
+      "id": "site_1795936753599_27pp8",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-29T07:19:13.599Z",
+      "updatedAt": "2026-11-29T07:19:13.599Z"
+    },
+    {
+      "id": "site_1795936753602_cyamp",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-11-29T07:19:13.602Z",
+      "updatedAt": "2026-11-29T07:19:13.602Z"
+    },
+    {
+      "id": "site_1796794472474_nbm3k",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T05:34:32.474Z",
+      "updatedAt": "2026-12-09T05:34:32.474Z"
+    },
+    {
+      "id": "site_1796794472476_s4rbe",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-12-09T05:34:32.476Z",
+      "updatedAt": "2026-12-09T05:34:32.476Z"
+    },
+    {
+      "id": "site_1796795615779_f8eae",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T05:53:35.779Z",
+      "updatedAt": "2026-12-09T05:53:35.779Z"
+    },
+    {
+      "id": "site_1796795615785_0pdxz",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-12-09T05:53:35.785Z",
+      "updatedAt": "2026-12-09T05:53:35.785Z"
+    },
+    {
+      "id": "site_1796796657074_yfnmc",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T06:10:57.074Z",
+      "updatedAt": "2026-12-09T06:10:57.074Z"
+    },
+    {
+      "id": "site_1796796657080_52uj0",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-12-09T06:10:57.080Z",
+      "updatedAt": "2026-12-09T06:10:57.080Z"
+    },
+    {
+      "id": "site_1796807200194_xpjuw",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T09:06:40.194Z",
+      "updatedAt": "2026-12-09T09:06:40.194Z"
+    },
+    {
+      "id": "site_1796807200202_9qdx9",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-12-09T09:06:40.202Z",
+      "updatedAt": "2026-12-09T09:06:40.202Z"
+    },
+    {
+      "id": "site_1796812042895_6rr37",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T10:27:22.895Z",
+      "updatedAt": "2026-12-09T10:27:22.895Z"
+    },
+    {
+      "id": "site_1796812042898_gcj6l",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-12-09T10:27:22.898Z",
+      "updatedAt": "2026-12-09T10:27:22.898Z"
+    },
+    {
+      "id": "site_1796812163793_a9k3n",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T10:29:23.793Z",
+      "updatedAt": "2026-12-09T10:29:23.793Z"
+    },
+    {
+      "id": "site_1796812163800_t7zzi",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-12-09T10:29:23.800Z",
+      "updatedAt": "2026-12-09T10:29:23.800Z"
+    },
+    {
+      "id": "site_1796816647075_qr24w",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T11:44:07.075Z",
+      "updatedAt": "2026-12-09T11:44:07.075Z"
+    },
+    {
+      "id": "site_1796816647082_7c52y",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-12-09T11:44:07.082Z",
+      "updatedAt": "2026-12-09T11:44:07.082Z"
+    },
+    {
+      "id": "site_1796817565733_1lq4v",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T11:59:25.733Z",
+      "updatedAt": "2026-12-09T11:59:25.733Z"
+    },
+    {
+      "id": "site_1796817565740_2htya",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-12-09T11:59:25.740Z",
+      "updatedAt": "2026-12-09T11:59:25.740Z"
+    },
+    {
+      "id": "site_1796819437177_xz5fs",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T12:30:37.177Z",
+      "updatedAt": "2026-12-09T12:30:37.177Z"
+    },
+    {
+      "id": "site_1796819437181_r9ca7",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-12-09T12:30:37.181Z",
+      "updatedAt": "2026-12-09T12:30:37.181Z"
+    },
+    {
+      "id": "site_1796819586511_61exy",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T12:33:06.511Z",
+      "updatedAt": "2026-12-09T12:33:06.511Z"
+    },
+    {
+      "id": "site_1796819586572_xjq19",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-12-09T12:33:06.572Z",
+      "updatedAt": "2026-12-09T12:33:06.572Z"
+    },
+    {
+      "id": "site_1796820819085_yqfg3",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T12:53:39.085Z",
+      "updatedAt": "2026-12-09T12:53:39.085Z"
+    },
+    {
+      "id": "site_1796820819089_6wdb2",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-12-09T12:53:39.089Z",
+      "updatedAt": "2026-12-09T12:53:39.089Z"
+    },
+    {
+      "id": "site_1796824901590_6pjou",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T14:01:41.590Z",
+      "updatedAt": "2026-12-09T14:01:41.590Z"
+    },
+    {
+      "id": "site_1796824901595_sixu4",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-12-09T14:01:41.595Z",
+      "updatedAt": "2026-12-09T14:01:41.595Z"
+    },
+    {
+      "id": "site_1796825543959_lcdmz",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T14:12:23.959Z",
+      "updatedAt": "2026-12-09T14:12:23.959Z"
+    },
+    {
+      "id": "site_1796825543963_ownv0",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-12-09T14:12:23.963Z",
+      "updatedAt": "2026-12-09T14:12:23.963Z"
+    },
+    {
+      "id": "site_1796826085222_7ocm0",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T14:21:25.222Z",
+      "updatedAt": "2026-12-09T14:21:25.222Z"
+    },
+    {
+      "id": "site_1796826085269_oo6rz",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-12-09T14:21:25.269Z",
+      "updatedAt": "2026-12-09T14:21:25.269Z"
+    },
+    {
+      "id": "site_1796826469897_1taox",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T14:27:49.897Z",
+      "updatedAt": "2026-12-09T14:27:49.897Z"
+    },
+    {
+      "id": "site_1796826469900_65tvz",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-12-09T14:27:49.900Z",
+      "updatedAt": "2026-12-09T14:27:49.900Z"
+    },
+    {
+      "id": "site_1796828427567_iisj0",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T15:00:27.567Z",
+      "updatedAt": "2026-12-09T15:00:27.567Z"
+    },
+    {
+      "id": "site_1796828427571_ij4dd",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-12-09T15:00:27.571Z",
+      "updatedAt": "2026-12-09T15:00:27.571Z"
+    },
+    {
+      "id": "site_1796829112474_n5ykg",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Alpha Corporate Office",
+      "type": "Office",
+      "address": "100 Alpha Towers, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "radius": 200,
+      "assignedWorkerIds": [
+        "worker_john_doe_101"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T15:11:52.474Z",
+      "updatedAt": "2026-12-09T15:11:52.474Z"
+    },
+    {
+      "id": "site_1796829112478_m9i8t",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "name": "Metro Construction Site #4",
+      "type": "Construction Site",
+      "address": "Outer Ring Road, Bangalore",
+      "latitude": 12.925,
+      "longitude": 77.685,
+      "radius": 300,
+      "assignedWorkerIds": [],
+      "isActive": true,
+      "createdAt": "2026-12-09T15:11:52.478Z",
+      "updatedAt": "2026-12-09T15:11:52.478Z"
+    }
+  ],
+  "TEST_GEOFENCE_BIZ_BETA": [
+    {
+      "id": "site_1792597656925_zcjrw",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-10-21T15:47:36.925Z",
+      "updatedAt": "2026-10-21T15:47:36.925Z"
+    },
+    {
+      "id": "site_1792597710906_lug48",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-10-21T15:48:30.906Z",
+      "updatedAt": "2026-10-21T15:48:30.906Z"
+    },
+    {
+      "id": "site_1792597725863_z8adu",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-10-21T15:48:45.863Z",
+      "updatedAt": "2026-10-21T15:48:45.863Z"
+    },
+    {
+      "id": "site_1792598008656_4rwb4",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-10-21T15:53:28.656Z",
+      "updatedAt": "2026-10-21T15:53:28.656Z"
+    },
+    {
+      "id": "site_1792665352236_g019z",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-10-22T10:35:52.236Z",
+      "updatedAt": "2026-10-22T10:35:52.236Z"
+    },
+    {
+      "id": "site_1793776108455_pgqh5",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-04T07:08:28.455Z",
+      "updatedAt": "2026-11-04T07:08:28.455Z"
+    },
+    {
+      "id": "site_1793953687382_c6s1t",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-06T08:28:07.382Z",
+      "updatedAt": "2026-11-06T08:28:07.382Z"
+    },
+    {
+      "id": "site_1793954534929_60emp",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-06T08:42:14.929Z",
+      "updatedAt": "2026-11-06T08:42:14.929Z"
+    },
+    {
+      "id": "site_1794029567051_s4d16",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-07T05:32:47.051Z",
+      "updatedAt": "2026-11-07T05:32:47.051Z"
+    },
+    {
+      "id": "site_1794029796534_iux5z",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-07T05:36:36.534Z",
+      "updatedAt": "2026-11-07T05:36:36.534Z"
+    },
+    {
+      "id": "site_1794030807662_vzk81",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-07T05:53:27.662Z",
+      "updatedAt": "2026-11-07T05:53:27.662Z"
+    },
+    {
+      "id": "site_1794293961477_337a3",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-10T06:59:21.477Z",
+      "updatedAt": "2026-11-10T06:59:21.477Z"
+    },
+    {
+      "id": "site_1794300140526_zn91l",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-10T08:42:20.526Z",
+      "updatedAt": "2026-11-10T08:42:20.526Z"
+    },
+    {
+      "id": "site_1794301941544_55prq",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-10T09:12:21.544Z",
+      "updatedAt": "2026-11-10T09:12:21.544Z"
+    },
+    {
+      "id": "site_1794302058323_58ftr",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-10T09:14:18.323Z",
+      "updatedAt": "2026-11-10T09:14:18.323Z"
+    },
+    {
+      "id": "site_1795936753600_ebuuj",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-11-29T07:19:13.600Z",
+      "updatedAt": "2026-11-29T07:19:13.600Z"
+    },
+    {
+      "id": "site_1796794472475_s5iwb",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T05:34:32.475Z",
+      "updatedAt": "2026-12-09T05:34:32.475Z"
+    },
+    {
+      "id": "site_1796795615781_7a0g3",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T05:53:35.781Z",
+      "updatedAt": "2026-12-09T05:53:35.781Z"
+    },
+    {
+      "id": "site_1796796657076_x9aat",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T06:10:57.076Z",
+      "updatedAt": "2026-12-09T06:10:57.076Z"
+    },
+    {
+      "id": "site_1796807200196_hbfk7",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T09:06:40.196Z",
+      "updatedAt": "2026-12-09T09:06:40.196Z"
+    },
+    {
+      "id": "site_1796812042896_9x3g5",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T10:27:22.896Z",
+      "updatedAt": "2026-12-09T10:27:22.896Z"
+    },
+    {
+      "id": "site_1796812163795_8ddgk",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T10:29:23.795Z",
+      "updatedAt": "2026-12-09T10:29:23.795Z"
+    },
+    {
+      "id": "site_1796816647076_1s7l8",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T11:44:07.076Z",
+      "updatedAt": "2026-12-09T11:44:07.076Z"
+    },
+    {
+      "id": "site_1796817565737_q99uk",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T11:59:25.737Z",
+      "updatedAt": "2026-12-09T11:59:25.737Z"
+    },
+    {
+      "id": "site_1796819437178_v8uf4",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T12:30:37.178Z",
+      "updatedAt": "2026-12-09T12:30:37.178Z"
+    },
+    {
+      "id": "site_1796819586568_6p5ym",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T12:33:06.568Z",
+      "updatedAt": "2026-12-09T12:33:06.568Z"
+    },
+    {
+      "id": "site_1796820819086_mjscx",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T12:53:39.086Z",
+      "updatedAt": "2026-12-09T12:53:39.086Z"
+    },
+    {
+      "id": "site_1796824901591_2v61k",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T14:01:41.591Z",
+      "updatedAt": "2026-12-09T14:01:41.591Z"
+    },
+    {
+      "id": "site_1796825543960_12svu",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T14:12:23.960Z",
+      "updatedAt": "2026-12-09T14:12:23.960Z"
+    },
+    {
+      "id": "site_1796826085222_gsgaa",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T14:21:25.222Z",
+      "updatedAt": "2026-12-09T14:21:25.222Z"
+    },
+    {
+      "id": "site_1796826469899_7atrs",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T14:27:49.899Z",
+      "updatedAt": "2026-12-09T14:27:49.899Z"
+    },
+    {
+      "id": "site_1796828427568_rw15s",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T15:00:27.568Z",
+      "updatedAt": "2026-12-09T15:00:27.568Z"
+    },
+    {
+      "id": "site_1796829112476_d6ap9",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "name": "Beta Warehouse",
+      "type": "Warehouse",
+      "address": "400 Beta Park, Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "radius": 350,
+      "assignedWorkerIds": [
+        "worker_jane_smith_102"
+      ],
+      "isActive": true,
+      "createdAt": "2026-12-09T15:11:52.476Z",
+      "updatedAt": "2026-12-09T15:11:52.476Z"
+    }
+  ]
+}

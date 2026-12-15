@@ -1,0 +1,32 @@
+User-agent: *
+Allow: /
+Allow: /landing
+Allow: /software
+Allow: /features
+Allow: /services
+Allow: /industries
+Allow: /pricing
+Allow: /about
+Allow: /contact
+Allow: /request-quote
+Allow: /book-consultation
+Allow: /faq
+Allow: /privacy-policy
+Allow: /terms-of-service
+Allow: /data-protection
+Allow: /service-limitations
+Allow: /register-business
+Allow: /login
+Allow: /activate-account
+Allow: /reset-password
+Allow: /contact-support
+Allow: /help
+
+# Disallow private dashboards, employee records, lead records, and authenticated routes
+Disallow: /admin/
+Disallow: /worker/
+Disallow: /super-admin/
+Disallow: /api/
+Disallow: /create-new-pin
+
+Sitemap: https://business-wages.ai.studio/sitemap.xml

@@ -1,0 +1,2156 @@
+{
+  "TEST_GEOFENCE_BIZ_ALPHA": [
+    {
+      "id": "geo_audit_1796829112497_yijqy",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1796829112480_njn91",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-12-09. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-12-09T15:11:52.497Z"
+    },
+    {
+      "id": "geo_audit_1796829112479_4wobc",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1796829112479_i7n64",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-12-09 to 2026-12-09 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-12-09T15:11:52.479Z"
+    },
+    {
+      "id": "geo_audit_1796829112478_u5ppa",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796829112478_m9i8t",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-12-09T15:11:52.478Z"
+    },
+    {
+      "id": "geo_audit_1796829112477_i99pm",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T15:11:52.477Z"
+    },
+    {
+      "id": "geo_audit_1796829112475_6u14z",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796829112474_n5ykg",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-12-09T15:11:52.475Z"
+    },
+    {
+      "id": "geo_audit_1796828427590_8itqm",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1796828427572_tc5df",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-12-09. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-12-09T15:00:27.590Z"
+    },
+    {
+      "id": "geo_audit_1796828427572_g6gaz",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1796828427571_pcwxm",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-12-09 to 2026-12-09 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-12-09T15:00:27.572Z"
+    },
+    {
+      "id": "geo_audit_1796828427571_sexoo",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796828427571_ij4dd",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-12-09T15:00:27.571Z"
+    },
+    {
+      "id": "geo_audit_1796828427570_uu9j7",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T15:00:27.570Z"
+    },
+    {
+      "id": "geo_audit_1796828427567_k001d",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796828427567_iisj0",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-12-09T15:00:27.567Z"
+    },
+    {
+      "id": "geo_audit_1796826469981_fhibx",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1796826469902_skmu2",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-12-09. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-12-09T14:27:49.981Z"
+    },
+    {
+      "id": "geo_audit_1796826469901_d6jgu",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1796826469901_zyf2l",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-12-09 to 2026-12-09 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-12-09T14:27:49.901Z"
+    },
+    {
+      "id": "geo_audit_1796826469900_cd49i",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796826469900_65tvz",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-12-09T14:27:49.900Z"
+    },
+    {
+      "id": "geo_audit_1796826469900_lwb4a",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T14:27:49.900Z"
+    },
+    {
+      "id": "geo_audit_1796826469897_65w8r",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796826469897_1taox",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-12-09T14:27:49.897Z"
+    },
+    {
+      "id": "geo_audit_1796826085287_q0crt",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1796826085270_s9tt9",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-12-09. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-12-09T14:21:25.287Z"
+    },
+    {
+      "id": "geo_audit_1796826085270_tjvgt",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1796826085270_9j0ts",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-12-09 to 2026-12-09 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-12-09T14:21:25.270Z"
+    },
+    {
+      "id": "geo_audit_1796826085269_1nylg",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796826085269_oo6rz",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-12-09T14:21:25.269Z"
+    },
+    {
+      "id": "geo_audit_1796826085268_h2pab",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T14:21:25.268Z"
+    },
+    {
+      "id": "geo_audit_1796826085222_x9oua",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796826085222_7ocm0",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-12-09T14:21:25.222Z"
+    },
+    {
+      "id": "geo_audit_1796825543983_h4d3j",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1796825543964_anuu0",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-12-09. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-12-09T14:12:23.983Z"
+    },
+    {
+      "id": "geo_audit_1796825543963_ubsgo",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1796825543963_3bfqo",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-12-09 to 2026-12-09 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-12-09T14:12:23.963Z"
+    },
+    {
+      "id": "geo_audit_1796825543963_4ju52",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796825543963_ownv0",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-12-09T14:12:23.963Z"
+    },
+    {
+      "id": "geo_audit_1796825543961_hxphy",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T14:12:23.961Z"
+    },
+    {
+      "id": "geo_audit_1796825543960_7vpv0",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796825543959_lcdmz",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-12-09T14:12:23.960Z"
+    },
+    {
+      "id": "geo_audit_1796824901618_m2o5t",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1796824901597_nstab",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-12-09. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-12-09T14:01:41.618Z"
+    },
+    {
+      "id": "geo_audit_1796824901596_6fjbd",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1796824901595_zusgg",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-12-09 to 2026-12-09 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-12-09T14:01:41.596Z"
+    },
+    {
+      "id": "geo_audit_1796824901595_dq174",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796824901595_sixu4",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-12-09T14:01:41.595Z"
+    },
+    {
+      "id": "geo_audit_1796824901594_mfdp6",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T14:01:41.594Z"
+    },
+    {
+      "id": "geo_audit_1796824901591_yduy1",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796824901590_6pjou",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-12-09T14:01:41.591Z"
+    },
+    {
+      "id": "geo_audit_1796820819107_f1k4w",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1796820819091_l8bcj",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-12-09. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-12-09T12:53:39.107Z"
+    },
+    {
+      "id": "geo_audit_1796820819090_jmvjn",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1796820819090_jq63x",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-12-09 to 2026-12-09 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-12-09T12:53:39.090Z"
+    },
+    {
+      "id": "geo_audit_1796820819089_yp9hm",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796820819089_6wdb2",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-12-09T12:53:39.089Z"
+    },
+    {
+      "id": "geo_audit_1796820819087_97kkq",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T12:53:39.087Z"
+    },
+    {
+      "id": "geo_audit_1796820819086_t6gwk",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796820819085_yqfg3",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-12-09T12:53:39.086Z"
+    },
+    {
+      "id": "geo_audit_1796819586592_iwwn5",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1796819586574_buwh6",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-12-09. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-12-09T12:33:06.592Z"
+    },
+    {
+      "id": "geo_audit_1796819586573_lezbg",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1796819586573_1ok6q",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-12-09 to 2026-12-09 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-12-09T12:33:06.573Z"
+    },
+    {
+      "id": "geo_audit_1796819586572_wpo55",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796819586572_xjq19",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-12-09T12:33:06.572Z"
+    },
+    {
+      "id": "geo_audit_1796819586571_t6280",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T12:33:06.571Z"
+    },
+    {
+      "id": "geo_audit_1796819586512_kf8oh",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796819586511_61exy",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-12-09T12:33:06.512Z"
+    },
+    {
+      "id": "geo_audit_1796819437200_g4rxx",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1796819437182_2fhtc",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-12-09. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-12-09T12:30:37.200Z"
+    },
+    {
+      "id": "geo_audit_1796819437182_l8izp",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1796819437181_q4pj6",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-12-09 to 2026-12-09 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-12-09T12:30:37.182Z"
+    },
+    {
+      "id": "geo_audit_1796819437181_vcrzp",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796819437181_r9ca7",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-12-09T12:30:37.181Z"
+    },
+    {
+      "id": "geo_audit_1796819437179_sc7g6",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T12:30:37.179Z"
+    },
+    {
+      "id": "geo_audit_1796819437177_br197",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796819437177_xz5fs",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-12-09T12:30:37.177Z"
+    },
+    {
+      "id": "geo_audit_1796817565792_7s0qx",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1796817565770_3okkl",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-12-09. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-12-09T11:59:25.792Z"
+    },
+    {
+      "id": "geo_audit_1796817565769_6jgij",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1796817565769_6ph55",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-12-09 to 2026-12-09 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-12-09T11:59:25.769Z"
+    },
+    {
+      "id": "geo_audit_1796817565768_tq1qj",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796817565740_2htya",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-12-09T11:59:25.768Z"
+    },
+    {
+      "id": "geo_audit_1796817565738_4va1m",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T11:59:25.738Z"
+    },
+    {
+      "id": "geo_audit_1796817565736_j0hdw",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796817565733_1lq4v",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-12-09T11:59:25.736Z"
+    },
+    {
+      "id": "geo_audit_1796816647104_dgots",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1796816647084_7j4r2",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-12-09. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-12-09T11:44:07.104Z"
+    },
+    {
+      "id": "geo_audit_1796816647083_zh4d5",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1796816647083_g161v",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-12-09 to 2026-12-09 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-12-09T11:44:07.083Z"
+    },
+    {
+      "id": "geo_audit_1796816647082_amxc0",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796816647082_7c52y",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-12-09T11:44:07.082Z"
+    },
+    {
+      "id": "geo_audit_1796816647078_evl39",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T11:44:07.078Z"
+    },
+    {
+      "id": "geo_audit_1796816647076_dqy9t",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796816647075_qr24w",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-12-09T11:44:07.076Z"
+    },
+    {
+      "id": "geo_audit_1796812163881_xdbyk",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1796812163803_t8tfp",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-12-09. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-12-09T10:29:23.881Z"
+    },
+    {
+      "id": "geo_audit_1796812163802_ka9bv",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1796812163802_juopk",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-12-09 to 2026-12-09 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-12-09T10:29:23.802Z"
+    },
+    {
+      "id": "geo_audit_1796812163801_7ty05",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796812163800_t7zzi",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-12-09T10:29:23.801Z"
+    },
+    {
+      "id": "geo_audit_1796812163797_zar25",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T10:29:23.797Z"
+    },
+    {
+      "id": "geo_audit_1796812163794_cwf4q",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796812163793_a9k3n",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-12-09T10:29:23.794Z"
+    },
+    {
+      "id": "geo_audit_1796812042918_xo0ou",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1796812042901_g97k7",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-12-09. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-12-09T10:27:22.918Z"
+    },
+    {
+      "id": "geo_audit_1796812042900_maut6",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1796812042900_4erdm",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-12-09 to 2026-12-09 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-12-09T10:27:22.900Z"
+    },
+    {
+      "id": "geo_audit_1796812042898_nvo5u",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796812042898_gcj6l",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-12-09T10:27:22.898Z"
+    },
+    {
+      "id": "geo_audit_1796812042897_7ty99",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T10:27:22.897Z"
+    },
+    {
+      "id": "geo_audit_1796812042896_nswzq",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796812042895_6rr37",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-12-09T10:27:22.896Z"
+    },
+    {
+      "id": "geo_audit_1796807200275_92hv6",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1796807200206_sxuva",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-12-09. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-12-09T09:06:40.275Z"
+    },
+    {
+      "id": "geo_audit_1796807200203_2sjp8",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1796807200203_8x11a",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-12-09 to 2026-12-09 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-12-09T09:06:40.203Z"
+    },
+    {
+      "id": "geo_audit_1796807200202_b30p3",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796807200202_9qdx9",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-12-09T09:06:40.202Z"
+    },
+    {
+      "id": "geo_audit_1796807200198_0na64",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T09:06:40.198Z"
+    },
+    {
+      "id": "geo_audit_1796807200195_1e03p",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796807200194_xpjuw",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-12-09T09:06:40.195Z"
+    },
+    {
+      "id": "geo_audit_1796796657119_tjwy9",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1796796657086_ezwlb",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-12-09. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-12-09T06:10:57.119Z"
+    },
+    {
+      "id": "geo_audit_1796796657084_6lkqi",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1796796657084_xdqdf",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-12-09 to 2026-12-09 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-12-09T06:10:57.084Z"
+    },
+    {
+      "id": "geo_audit_1796796657083_wqiv6",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796796657080_52uj0",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-12-09T06:10:57.083Z"
+    },
+    {
+      "id": "geo_audit_1796796657078_7dtmt",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T06:10:57.078Z"
+    },
+    {
+      "id": "geo_audit_1796796657075_iuw18",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796796657074_yfnmc",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-12-09T06:10:57.075Z"
+    },
+    {
+      "id": "geo_audit_1796795615853_cln8v",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1796795615797_0e5is",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-12-09. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-12-09T05:53:35.853Z"
+    },
+    {
+      "id": "geo_audit_1796795615788_lclwe",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1796795615787_3ldfp",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-12-09 to 2026-12-09 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-12-09T05:53:35.789Z"
+    },
+    {
+      "id": "geo_audit_1796795615786_33nvq",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796795615785_0pdxz",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-12-09T05:53:35.786Z"
+    },
+    {
+      "id": "geo_audit_1796795615783_yjp20",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T05:53:35.783Z"
+    },
+    {
+      "id": "geo_audit_1796795615780_sb9a7",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796795615779_f8eae",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-12-09T05:53:35.780Z"
+    },
+    {
+      "id": "geo_audit_1796794472544_suaro",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1796794472479_36it9",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-12-09. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-12-09T05:34:32.544Z"
+    },
+    {
+      "id": "geo_audit_1796794472478_42kme",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1796794472478_9950f",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-12-09 to 2026-12-09 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-12-09T05:34:32.478Z"
+    },
+    {
+      "id": "geo_audit_1796794472478_x0qzk",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796794472476_s4rbe",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-12-09T05:34:32.478Z"
+    },
+    {
+      "id": "geo_audit_1796794472476_bsuql",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T05:34:32.476Z"
+    },
+    {
+      "id": "geo_audit_1796794472475_b41f4",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796794472474_nbm3k",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-12-09T05:34:32.475Z"
+    },
+    {
+      "id": "geo_audit_1795936753676_2ct4s",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1795936753605_k5kmv",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-11-29. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-11-29T07:19:13.676Z"
+    },
+    {
+      "id": "geo_audit_1795936753604_k4u3z",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1795936753604_gsvip",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-11-29 to 2026-11-29 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-11-29T07:19:13.604Z"
+    },
+    {
+      "id": "geo_audit_1795936753602_kr9tm",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1795936753602_cyamp",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-11-29T07:19:13.602Z"
+    },
+    {
+      "id": "geo_audit_1795936753601_m1pu3",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-29T07:19:13.601Z"
+    },
+    {
+      "id": "geo_audit_1795936753600_3sq41",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1795936753599_27pp8",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-11-29T07:19:13.600Z"
+    },
+    {
+      "id": "geo_audit_1794302058350_6766z",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1794302058327_fk30y",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-11-10. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-11-10T09:14:18.350Z"
+    },
+    {
+      "id": "geo_audit_1794302058326_khlfc",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1794302058326_pvlpr",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-11-10 to 2026-11-10 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-11-10T09:14:18.326Z"
+    },
+    {
+      "id": "geo_audit_1794302058325_tfgv3",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794302058325_lc7st",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-11-10T09:14:18.325Z"
+    },
+    {
+      "id": "geo_audit_1794302058324_jgnjs",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-10T09:14:18.324Z"
+    },
+    {
+      "id": "geo_audit_1794302058323_vo3vf",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794302058322_bkho6",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-11-10T09:14:18.323Z"
+    },
+    {
+      "id": "geo_audit_1794301941572_1zqzi",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1794301941549_3sak7",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-11-10. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-11-10T09:12:21.572Z"
+    },
+    {
+      "id": "geo_audit_1794301941547_7pnqp",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1794301941546_s5e7f",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-11-10 to 2026-11-10 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-11-10T09:12:21.547Z"
+    },
+    {
+      "id": "geo_audit_1794301941546_t6vj7",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794301941546_kvygd",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-11-10T09:12:21.546Z"
+    },
+    {
+      "id": "geo_audit_1794301941545_d8jt1",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-10T09:12:21.545Z"
+    },
+    {
+      "id": "geo_audit_1794301941544_y9d9q",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794301941543_k1v3q",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-11-10T09:12:21.544Z"
+    },
+    {
+      "id": "geo_audit_1794300140566_nfi3m",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1794300140530_2dgcf",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-11-10. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-11-10T08:42:20.566Z"
+    },
+    {
+      "id": "geo_audit_1794300140529_wk31i",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1794300140529_dynnc",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-11-10 to 2026-11-10 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-11-10T08:42:20.529Z"
+    },
+    {
+      "id": "geo_audit_1794300140529_pud85",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794300140528_653g6",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-11-10T08:42:20.529Z"
+    },
+    {
+      "id": "geo_audit_1794300140527_p0isy",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-10T08:42:20.527Z"
+    },
+    {
+      "id": "geo_audit_1794300140525_y1pm0",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794300140524_4xewt",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-11-10T08:42:20.525Z"
+    },
+    {
+      "id": "geo_audit_1794293961504_5pfwo",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1794293961481_lxvuk",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-11-10. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-11-10T06:59:21.504Z"
+    },
+    {
+      "id": "geo_audit_1794293961480_es3c6",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1794293961480_3twv5",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-11-10 to 2026-11-10 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-11-10T06:59:21.480Z"
+    },
+    {
+      "id": "geo_audit_1794293961479_hega4",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794293961479_mk433",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-11-10T06:59:21.479Z"
+    },
+    {
+      "id": "geo_audit_1794293961478_hqom8",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-10T06:59:21.478Z"
+    },
+    {
+      "id": "geo_audit_1794293961476_n1v8r",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794293961475_hqou1",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-11-10T06:59:21.476Z"
+    },
+    {
+      "id": "geo_audit_1794030807682_jyzlf",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1794030807665_bi35x",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-11-07. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-11-07T05:53:27.682Z"
+    },
+    {
+      "id": "geo_audit_1794030807664_qt00p",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1794030807664_ndzj6",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-11-07 to 2026-11-07 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-11-07T05:53:27.664Z"
+    },
+    {
+      "id": "geo_audit_1794030807663_pm9rp",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794030807663_1vvw5",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-11-07T05:53:27.663Z"
+    },
+    {
+      "id": "geo_audit_1794030807663_t9sw1",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-07T05:53:27.663Z"
+    },
+    {
+      "id": "geo_audit_1794030807662_y2340",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794030807662_v0och",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-11-07T05:53:27.662Z"
+    },
+    {
+      "id": "geo_audit_1794029796553_abcke",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1794029796536_6094m",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-11-07. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-11-07T05:36:36.553Z"
+    },
+    {
+      "id": "geo_audit_1794029796535_dinwj",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1794029796535_xbnju",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-11-07 to 2026-11-07 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-11-07T05:36:36.535Z"
+    },
+    {
+      "id": "geo_audit_1794029796535_bm01t",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794029796535_xbvc0",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-11-07T05:36:36.535Z"
+    },
+    {
+      "id": "geo_audit_1794029796534_r3r43",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-07T05:36:36.534Z"
+    },
+    {
+      "id": "geo_audit_1794029796533_drq1u",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794029796533_wioem",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-11-07T05:36:36.533Z"
+    },
+    {
+      "id": "geo_audit_1794029567070_1d4vv",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1794029567053_lei2f",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-11-07. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-11-07T05:32:47.070Z"
+    },
+    {
+      "id": "geo_audit_1794029567053_nr3pz",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1794029567053_ztz6s",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-11-07 to 2026-11-07 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-11-07T05:32:47.053Z"
+    },
+    {
+      "id": "geo_audit_1794029567052_3hive",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794029567052_44e27",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-11-07T05:32:47.052Z"
+    },
+    {
+      "id": "geo_audit_1794029567052_0bwb0",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-07T05:32:47.052Z"
+    },
+    {
+      "id": "geo_audit_1794029567051_133tm",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794029567050_45xev",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-11-07T05:32:47.051Z"
+    },
+    {
+      "id": "geo_audit_1793954534954_w76eg",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1793954534931_a0wef",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-11-06. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-11-06T08:42:14.954Z"
+    },
+    {
+      "id": "geo_audit_1793954534931_lm75z",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1793954534931_p2qp8",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-11-06 to 2026-11-06 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-11-06T08:42:14.931Z"
+    },
+    {
+      "id": "geo_audit_1793954534930_gvw76",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1793954534930_nyc2o",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-11-06T08:42:14.930Z"
+    },
+    {
+      "id": "geo_audit_1793954534930_fiqt5",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-06T08:42:14.930Z"
+    },
+    {
+      "id": "geo_audit_1793954534929_96tji",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1793954534929_jdyj3",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-11-06T08:42:14.929Z"
+    },
+    {
+      "id": "geo_audit_1793953687402_f7r08",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1793953687384_ld0g3",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-11-06. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-11-06T08:28:07.402Z"
+    },
+    {
+      "id": "geo_audit_1793953687383_6owyo",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1793953687383_9j1o9",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-11-06 to 2026-11-06 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-11-06T08:28:07.383Z"
+    },
+    {
+      "id": "geo_audit_1793953687383_rzaiq",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1793953687383_omvi2",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-11-06T08:28:07.383Z"
+    },
+    {
+      "id": "geo_audit_1793953687383_1nfsd",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-06T08:28:07.383Z"
+    },
+    {
+      "id": "geo_audit_1793953687382_s10s0",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1793953687381_q4tug",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-11-06T08:28:07.382Z"
+    },
+    {
+      "id": "geo_audit_1793776108482_g13yv",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1793776108458_fywty",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-11-04. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-11-04T07:08:28.482Z"
+    },
+    {
+      "id": "geo_audit_1793776108457_jkl6d",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1793776108457_z629y",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-11-04 to 2026-11-04 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-11-04T07:08:28.457Z"
+    },
+    {
+      "id": "geo_audit_1793776108457_81qvc",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1793776108456_cy9ti",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-11-04T07:08:28.457Z"
+    },
+    {
+      "id": "geo_audit_1793776108456_la45o",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-04T07:08:28.456Z"
+    },
+    {
+      "id": "geo_audit_1793776108454_zezh6",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1793776108453_tl3p6",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-11-04T07:08:28.454Z"
+    },
+    {
+      "id": "geo_audit_1792665352262_df4wx",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1792665352239_19y7l",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-10-22. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-10-22T10:35:52.262Z"
+    },
+    {
+      "id": "geo_audit_1792665352238_s958g",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1792665352238_w5hcj",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-10-22 to 2026-10-22 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-10-22T10:35:52.238Z"
+    },
+    {
+      "id": "geo_audit_1792665352237_e7qss",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1792665352237_jpq04",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-10-22T10:35:52.237Z"
+    },
+    {
+      "id": "geo_audit_1792665352237_v5yvp",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-10-22T10:35:52.237Z"
+    },
+    {
+      "id": "geo_audit_1792665352236_2htuw",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1792665352235_j5pcs",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-10-22T10:35:52.236Z"
+    },
+    {
+      "id": "geo_audit_1792598008681_4otop",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1792598008659_buvrf",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-10-21. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-10-21T15:53:28.681Z"
+    },
+    {
+      "id": "geo_audit_1792598008658_xaoo3",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1792598008658_iq0n1",
+      "targetName": "John Doe",
+      "actor": "SYSTEM",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-10-21 to 2026-10-21 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-10-21T15:53:28.658Z"
+    },
+    {
+      "id": "geo_audit_1792598008658_mkhz2",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1792598008657_7zxv2",
+      "targetName": "Metro Construction Site #4",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-10-21T15:53:28.658Z"
+    },
+    {
+      "id": "geo_audit_1792598008657_90fz9",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-10-21T15:53:28.657Z"
+    },
+    {
+      "id": "geo_audit_1792598008656_zd82z",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1792598008655_i6y0b",
+      "targetName": "Alpha Corporate Office",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-10-21T15:53:28.656Z"
+    },
+    {
+      "id": "geo_audit_1792597725887_bb2oy",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1792597725867_x8rrc",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-10-21. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-10-21T15:48:45.887Z"
+    },
+    {
+      "id": "geo_audit_1792597725865_3goga",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1792597725865_2f3h8",
+      "targetName": "John Doe",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-10-21 to 2026-10-21 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-10-21T15:48:45.865Z"
+    },
+    {
+      "id": "geo_audit_1792597725865_87i4o",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1792597725865_n38ts",
+      "targetName": "Metro Construction Site #4",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-10-21T15:48:45.865Z"
+    },
+    {
+      "id": "geo_audit_1792597725864_4rf95",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-10-21T15:48:45.864Z"
+    },
+    {
+      "id": "geo_audit_1792597725863_x8fnx",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1792597725862_tt4jx",
+      "targetName": "Alpha Corporate Office",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-10-21T15:48:45.863Z"
+    },
+    {
+      "id": "geo_audit_1792597710935_kfc7p",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "EXCEPTION_APPROVED",
+      "targetId": "exc_1792597710909_a5c30",
+      "targetName": "John Doe",
+      "actor": "Owner John",
+      "details": "Manager approved location exception for John Doe on 2026-10-21. Reason: \"Verified with employee: was picking up spare parts at vendor warehouse\"",
+      "timestamp": "2026-10-21T15:48:30.935Z"
+    },
+    {
+      "id": "geo_audit_1792597710908_x956d",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1792597710907_awrpr",
+      "targetName": "John Doe",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-10-21 to 2026-10-21 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-10-21T15:48:30.908Z"
+    },
+    {
+      "id": "geo_audit_1792597710907_s26yg",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1792597710907_mxbtj",
+      "targetName": "Metro Construction Site #4",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-10-21T15:48:30.907Z"
+    },
+    {
+      "id": "geo_audit_1792597710907_ag5yf",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-10-21T15:48:30.907Z"
+    },
+    {
+      "id": "geo_audit_1792597710906_yiehg",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1792597710905_7n846",
+      "targetName": "Alpha Corporate Office",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-10-21T15:48:30.906Z"
+    },
+    {
+      "id": "geo_audit_1792597656927_upaaj",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "TEMPORARY_ASSIGNMENT_CREATED",
+      "targetId": "assign_1792597656927_e1ics",
+      "targetName": "John Doe",
+      "details": "Assigned John Doe to \"Metro Construction Site #4\" from 2026-10-21 to 2026-10-21 for: \"Client Visit / Site Duty\"",
+      "timestamp": "2026-10-21T15:47:36.927Z"
+    },
+    {
+      "id": "geo_audit_1792597656927_5nl2b",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1792597656927_2cw96",
+      "targetName": "Metro Construction Site #4",
+      "details": "Created workplace \"Metro Construction Site #4\" (Radius: 300m, Coords: [12.925, 77.685])",
+      "timestamp": "2026-10-21T15:47:36.927Z"
+    },
+    {
+      "id": "geo_audit_1792597656926_yh5kk",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "details": "Updated geofence settings: enabled=true, outsideAction=BLOCK, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-10-21T15:47:36.926Z"
+    },
+    {
+      "id": "geo_audit_1792597656925_q01qe",
+      "businessCode": "TEST_GEOFENCE_BIZ_ALPHA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1792597656924_q6aqp",
+      "targetName": "Alpha Corporate Office",
+      "details": "Created workplace \"Alpha Corporate Office\" (Radius: 200m, Coords: [12.9716, 77.5946])",
+      "timestamp": "2026-10-21T15:47:36.925Z"
+    }
+  ],
+  "TEST_GEOFENCE_BIZ_BETA": [
+    {
+      "id": "geo_audit_1796829112478_5w2de",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T15:11:52.478Z"
+    },
+    {
+      "id": "geo_audit_1796829112476_qs6o5",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796829112476_d6ap9",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-12-09T15:11:52.476Z"
+    },
+    {
+      "id": "geo_audit_1796828427570_gyrdi",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T15:00:27.570Z"
+    },
+    {
+      "id": "geo_audit_1796828427568_ehwci",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796828427568_rw15s",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-12-09T15:00:27.568Z"
+    },
+    {
+      "id": "geo_audit_1796826469900_3rkhz",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T14:27:49.900Z"
+    },
+    {
+      "id": "geo_audit_1796826469899_mp08d",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796826469899_7atrs",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-12-09T14:27:49.899Z"
+    },
+    {
+      "id": "geo_audit_1796826085269_qkuoh",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T14:21:25.269Z"
+    },
+    {
+      "id": "geo_audit_1796826085268_w7yun",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796826085222_gsgaa",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-12-09T14:21:25.268Z"
+    },
+    {
+      "id": "geo_audit_1796825543962_hb1bb",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T14:12:23.962Z"
+    },
+    {
+      "id": "geo_audit_1796825543960_0y9kj",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796825543960_12svu",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-12-09T14:12:23.960Z"
+    },
+    {
+      "id": "geo_audit_1796824901594_d34vy",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T14:01:41.594Z"
+    },
+    {
+      "id": "geo_audit_1796824901592_met98",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796824901591_2v61k",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-12-09T14:01:41.592Z"
+    },
+    {
+      "id": "geo_audit_1796820819089_gy2d3",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T12:53:39.089Z"
+    },
+    {
+      "id": "geo_audit_1796820819086_i4pp2",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796820819086_mjscx",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-12-09T12:53:39.086Z"
+    },
+    {
+      "id": "geo_audit_1796819586572_nalhl",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T12:33:06.572Z"
+    },
+    {
+      "id": "geo_audit_1796819586569_esz9u",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796819586568_6p5ym",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-12-09T12:33:06.569Z"
+    },
+    {
+      "id": "geo_audit_1796819437180_qdvjg",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T12:30:37.180Z"
+    },
+    {
+      "id": "geo_audit_1796819437178_k2ear",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796819437178_v8uf4",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-12-09T12:30:37.178Z"
+    },
+    {
+      "id": "geo_audit_1796817565739_ttq2z",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T11:59:25.739Z"
+    },
+    {
+      "id": "geo_audit_1796817565737_iytv2",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796817565737_q99uk",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-12-09T11:59:25.737Z"
+    },
+    {
+      "id": "geo_audit_1796816647079_3puot",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T11:44:07.079Z"
+    },
+    {
+      "id": "geo_audit_1796816647077_qjd4u",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796816647076_1s7l8",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-12-09T11:44:07.077Z"
+    },
+    {
+      "id": "geo_audit_1796812163798_x4xz2",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T10:29:23.798Z"
+    },
+    {
+      "id": "geo_audit_1796812163795_ksyky",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796812163795_8ddgk",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-12-09T10:29:23.795Z"
+    },
+    {
+      "id": "geo_audit_1796812042897_x15h9",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T10:27:22.897Z"
+    },
+    {
+      "id": "geo_audit_1796812042896_w13zc",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796812042896_9x3g5",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-12-09T10:27:22.896Z"
+    },
+    {
+      "id": "geo_audit_1796807200199_6ui4c",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T09:06:40.199Z"
+    },
+    {
+      "id": "geo_audit_1796807200197_2dvbl",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796807200196_hbfk7",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-12-09T09:06:40.197Z"
+    },
+    {
+      "id": "geo_audit_1796796657079_mz9r9",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T06:10:57.079Z"
+    },
+    {
+      "id": "geo_audit_1796796657076_maeha",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796796657076_x9aat",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-12-09T06:10:57.077Z"
+    },
+    {
+      "id": "geo_audit_1796795615784_i4x46",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T05:53:35.784Z"
+    },
+    {
+      "id": "geo_audit_1796795615781_llbtb",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796795615781_7a0g3",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-12-09T05:53:35.781Z"
+    },
+    {
+      "id": "geo_audit_1796794472476_jg7og",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-12-09T05:34:32.476Z"
+    },
+    {
+      "id": "geo_audit_1796794472475_9y5xw",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1796794472475_s5iwb",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-12-09T05:34:32.475Z"
+    },
+    {
+      "id": "geo_audit_1795936753602_bkht5",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-29T07:19:13.602Z"
+    },
+    {
+      "id": "geo_audit_1795936753600_fu74v",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1795936753600_ebuuj",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-11-29T07:19:13.600Z"
+    },
+    {
+      "id": "geo_audit_1794302058325_fziap",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-10T09:14:18.325Z"
+    },
+    {
+      "id": "geo_audit_1794302058323_pl9zc",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794302058323_58ftr",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-11-10T09:14:18.323Z"
+    },
+    {
+      "id": "geo_audit_1794301941545_u3ae7",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-10T09:12:21.545Z"
+    },
+    {
+      "id": "geo_audit_1794301941544_6pbj5",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794301941544_55prq",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-11-10T09:12:21.544Z"
+    },
+    {
+      "id": "geo_audit_1794300140528_k9o77",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-10T08:42:20.528Z"
+    },
+    {
+      "id": "geo_audit_1794300140526_1u5p3",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794300140526_zn91l",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-11-10T08:42:20.526Z"
+    },
+    {
+      "id": "geo_audit_1794293961478_sd9zy",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-10T06:59:21.478Z"
+    },
+    {
+      "id": "geo_audit_1794293961477_6qupp",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794293961477_337a3",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-11-10T06:59:21.477Z"
+    },
+    {
+      "id": "geo_audit_1794030807663_9u3h6",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-07T05:53:27.663Z"
+    },
+    {
+      "id": "geo_audit_1794030807662_hame6",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794030807662_vzk81",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-11-07T05:53:27.662Z"
+    },
+    {
+      "id": "geo_audit_1794029796534_lt1gj",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-07T05:36:36.534Z"
+    },
+    {
+      "id": "geo_audit_1794029796534_amu4c",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794029796534_iux5z",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-11-07T05:36:36.534Z"
+    },
+    {
+      "id": "geo_audit_1794029567052_kt9ya",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-07T05:32:47.052Z"
+    },
+    {
+      "id": "geo_audit_1794029567051_ugtxo",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1794029567051_s4d16",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-11-07T05:32:47.051Z"
+    },
+    {
+      "id": "geo_audit_1793954534930_5cqmc",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-06T08:42:14.930Z"
+    },
+    {
+      "id": "geo_audit_1793954534930_ceol6",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1793954534929_60emp",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-11-06T08:42:14.930Z"
+    },
+    {
+      "id": "geo_audit_1793953687383_tfbsm",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-06T08:28:07.383Z"
+    },
+    {
+      "id": "geo_audit_1793953687382_60tla",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1793953687382_c6s1t",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-11-06T08:28:07.382Z"
+    },
+    {
+      "id": "geo_audit_1793776108456_gd6kz",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-11-04T07:08:28.456Z"
+    },
+    {
+      "id": "geo_audit_1793776108455_79tb7",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1793776108455_pgqh5",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-11-04T07:08:28.455Z"
+    },
+    {
+      "id": "geo_audit_1792665352237_5i8ce",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-10-22T10:35:52.237Z"
+    },
+    {
+      "id": "geo_audit_1792665352236_uauqv",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1792665352236_g019z",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-10-22T10:35:52.236Z"
+    },
+    {
+      "id": "geo_audit_1792598008657_j8mgq",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "actor": "SYSTEM",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-10-21T15:53:28.657Z"
+    },
+    {
+      "id": "geo_audit_1792598008656_9sjn1",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1792598008656_4rwb4",
+      "targetName": "Beta Warehouse",
+      "actor": "SYSTEM",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-10-21T15:53:28.656Z"
+    },
+    {
+      "id": "geo_audit_1792597725864_4x1hs",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-10-21T15:48:45.864Z"
+    },
+    {
+      "id": "geo_audit_1792597725863_27qrs",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1792597725863_z8adu",
+      "targetName": "Beta Warehouse",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-10-21T15:48:45.863Z"
+    },
+    {
+      "id": "geo_audit_1792597710907_a0yh8",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-10-21T15:48:30.907Z"
+    },
+    {
+      "id": "geo_audit_1792597710906_1uogy",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1792597710906_lug48",
+      "targetName": "Beta Warehouse",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-10-21T15:48:30.906Z"
+    },
+    {
+      "id": "geo_audit_1792597656926_jackx",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "GEOFENCE_SETTINGS_UPDATED",
+      "details": "Updated geofence settings: enabled=false, outsideAction=ALLOW_WITH_WARNING, clockOutPolicy=OPTIONAL, gpsAccuracyThreshold=50m",
+      "timestamp": "2026-10-21T15:47:36.927Z"
+    },
+    {
+      "id": "geo_audit_1792597656925_n3dff",
+      "businessCode": "TEST_GEOFENCE_BIZ_BETA",
+      "action": "WORKPLACE_CREATED",
+      "targetId": "site_1792597656925_zcjrw",
+      "targetName": "Beta Warehouse",
+      "details": "Created workplace \"Beta Warehouse\" (Radius: 350m, Coords: [17.385, 78.4867])",
+      "timestamp": "2026-10-21T15:47:36.925Z"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "accounts": {
+    "business.wages@gmail.com": {
+      "email": "business.wages@gmail.com",
+      "role": "SUPER_ADMIN",
+      "fullName": "Business & Wages Master Admin",
+      "passwordHash": "f376f9ef7bb248ab485e90cbfafcfbd90b82330e3993328acebe47bfb3d78ff5abafc5105c8cdb87cde48b87aea6d06bd499165ba2515f4a70db52a9481a75e9",
+      "salt": "5aeea47b8facd988585fb33a5a9ec6e3",
+      "mustChangePassword": false,
+      "lastLoginAt": "2026-11-10T09:14:16.618Z",
+      "updatedAt": "2026-10-16T07:47:56.417Z"
+    },
+    "ar468jun@gmail.com": {
+      "email": "ar468jun@gmail.com",
+      "role": "SUPER_ADMIN",
+      "fullName": "Super Administrator (Arjun)",
+      "passwordHash": "47586fe36460a407088b31a7db004a0e5cafac353d1b931fce8ea1f306cbad55261eb4dedee17d6ef249a33084937047aed63c339757f4cc32a7c2262d4c7058",
+      "salt": "f91e7e72caa27d5ac6fb0d0465dd290f",
+      "mustChangePassword": false,
+      "updatedAt": "2026-12-09T09:06:48.573Z",
+      "lastLoginAt": "2026-12-09T09:06:48.699Z"
+    },
+    "tejastratechdistrubutors@gmail.com": {
+      "email": "tejastratechdistrubutors@gmail.com",
+      "role": "SUPER_ADMIN",
+      "fullName": "Super Administrator (Tejas)",
+      "passwordHash": "c88e769122c4a246e88d3106119f7ace27fc47020a40d82920ba3c01c55515fae80f10bdc73b7bb7bec9d5b3773155a56294413b78df488eaa4669e68e8fe87c",
+      "salt": "41c23396e99decea0c7d99179ac22e09",
+      "mustChangePassword": true,
+      "updatedAt": "2026-10-22T10:28:24.505Z"
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "TEJASTR01": {
+    "businessCode": "TEJASTR01",
+    "businessName": "Tejas Enterprises",
+    "status": "ACTIVE",
+    "planName": "Standard Business Plan",
+    "startDate": "2026-10-01T09:13:37.880Z",
+    "expiresAt": "2026-12-30T09:13:37.880Z",
+    "daysRemaining": 57,
+    "lastPaymentDate": "2026-11-04T07:08:16.799Z",
+    "lastPaymentAmount": 99,
+    "lastPaymentOrderId": "order_Tw0hCdpHAydO51",
+    "currency": "INR",
+    "isOneTime": true,
+    "renewalHistory": [
+      {
+        "id": "hist-1793776096799-wdw7b",
+        "date": "2026-11-04T07:08:16.799Z",
+        "type": "PAYMENT",
+        "daysAdded": 30,
+        "paymentOrderId": "order_Tw0hCdpHAydO51",
+        "amount": 99,
+        "reason": "Online Cashfree verified subscription renewal",
+        "actor": "PAYMENT_GATEWAY",
+        "paymentMethod": "Razorpay PG"
+      },
+      {
+        "id": "hist-1792142526996",
+        "date": "2026-10-16T09:22:06.996Z",
+        "type": "MANUAL_EXTEND",
+        "daysAdded": 30,
+        "reason": "Customer Courtesy Extension",
+        "actor": "business.wages@gmail.com"
+      },
+      {
+        "id": "hist-init-1",
+        "date": "2026-10-01T09:13:37.880Z",
+        "type": "PAYMENT",
+        "daysAdded": 30,
+        "paymentOrderId": "order_bw_TEJASTR01_1729060000000",
+        "amount": 99,
+        "reason": "Initial 30-day subscription",
+        "actor": "PAYMENT_GATEWAY"
+      }
+    ]
+  },
+  "ARC001": {
+    "businessCode": "ARC001",
+    "businessName": "Arc Industries",
+    "status": "ACTIVE",
+    "planName": "Standard Business Plan",
+    "startDate": "2026-10-11T09:13:37.880Z",
+    "expiresAt": "2026-11-10T09:13:37.880Z",
+    "daysRemaining": 25,
+    "lastPaymentDate": "2026-10-11T09:13:37.880Z",
+    "lastPaymentAmount": 99,
+    "lastPaymentOrderId": "order_bw_ARC001_1729070000000",
+    "currency": "INR",
+    "isOneTime": true,
+    "renewalHistory": [
+      {
+        "id": "hist-init-2",
+        "date": "2026-10-11T09:13:37.880Z",
+        "type": "PAYMENT",
+        "daysAdded": 30,
+        "paymentOrderId": "order_bw_ARC001_1729070000000",
+        "amount": 99,
+        "reason": "Online Cashfree renewal",
+        "actor": "PAYMENT_GATEWAY"
+      }
+    ]
+  },
+  "DEMO01": {
+    "businessCode": "DEMO01",
+    "businessName": "Vanguard Global Corp",
+    "status": "ACTIVE",
+    "planName": "Standard Business Plan",
+    "startDate": "2026-09-26T09:13:37.880Z",
+    "expiresAt": "2026-12-25T09:13:37.880Z",
+    "daysRemaining": 68,
+    "currency": "INR",
+    "isOneTime": true,
+    "renewalHistory": [
+      {
+        "id": "hist-1792382940661-w0lrp",
+        "date": "2026-10-19T04:09:00.661Z",
+        "type": "PAYMENT",
+        "daysAdded": 30,
+        "paymentOrderId": "order_bw_DEMO01_1792382940657",
+        "amount": 99,
+        "reason": "Online Cashfree verified subscription renewal",
+        "actor": "PAYMENT_GATEWAY",
+        "paymentMethod": "Cashfree PG"
+      },
+      {
+        "id": "hist-1792382940639-2zy81",
+        "date": "2026-10-19T04:09:00.639Z",
+        "type": "PAYMENT",
+        "daysAdded": 30,
+        "paymentOrderId": "order_bw_DEMO01_1792382940631",
+        "amount": 99,
+        "reason": "Online Cashfree verified subscription renewal",
+        "actor": "PAYMENT_GATEWAY",
+        "paymentMethod": "Cashfree PG"
+      },
+      {
+        "id": "hist-init-3",
+        "date": "2026-09-26T09:13:37.880Z",
+        "type": "MANUAL_GRANT",
+        "daysAdded": 30,
+        "reason": "Workspace creation trial period",
+        "actor": "SYSTEM"
+      }
+    ],
+    "lastPaymentDate": "2026-10-19T04:09:00.661Z",
+    "lastPaymentAmount": 99,
+    "lastPaymentOrderId": "order_bw_DEMO01_1792382940657"
+  },
+  "EXPIRED_TEST": {
+    "businessCode": "EXPIRED_TEST",
+    "status": "ACTIVE",
+    "planName": "Standard Business Plan",
+    "startDate": "2026-10-19T04:09:08.481Z",
+    "expiresAt": "2026-11-18T04:09:08.507Z",
+    "currency": "INR",
+    "isOneTime": true,
+    "renewalHistory": [
+      {
+        "id": "hist-1792382948507-bcrsp",
+        "date": "2026-10-19T04:09:08.507Z",
+        "type": "PAYMENT",
+        "daysAdded": 30,
+        "paymentOrderId": "order_bw_EXPIREDTEST_1792382948503",
+        "amount": 99,
+        "reason": "Online Cashfree verified subscription renewal",
+        "actor": "PAYMENT_GATEWAY",
+        "paymentMethod": "Cashfree PG"
+      },
+      {
+        "id": "hist-1792382948481",
+        "date": "2026-10-19T04:09:08.481Z",
+        "type": "MANUAL_REVOKE",
+        "reason": "Testing expired renewal flow",
+        "actor": "business.wages@gmail.com"
+      }
+    ],
+    "daysRemaining": 30,
+    "lastPaymentDate": "2026-10-19T04:09:08.507Z",
+    "lastPaymentAmount": 99,
+    "lastPaymentOrderId": "order_bw_EXPIREDTEST_1792382948503"
+  },
+  "BIZ000006": {
+    "businessCode": "BIZ000006",
+    "businessName": "BIZ000006",
+    "status": "TRIAL",
+    "planName": "Standard Business Plan",
+    "startDate": "2026-11-10T08:37:48.636Z",
+    "expiresAt": "2026-12-10T08:37:48.636Z",
+    "daysRemaining": 30,
+    "currency": "INR",
+    "isOneTime": true,
+    "renewalHistory": [
+      {
+        "id": "hist-1794299868636",
+        "date": "2026-11-10T08:37:48.636Z",
+        "type": "MANUAL_GRANT",
+        "daysAdded": 30,
+        "reason": "Initial 30-day workspace access",
+        "actor": "SYSTEM"
+      }
+    ]
+  }
+}
